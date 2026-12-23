@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=DM+Serif+Display&display=swap');
+:root{--black:#120b0c;--pink:#fbb4c0;--blush:#eaddda;--card:#f4ebe9;--rose:#94475a;--ink:#2b2022}
+*{box-sizing:border-box}
+body{margin:0;padding:24px;font:16px/1.6 'DM Sans',Arial,sans-serif;color:var(--ink);background:radial-gradient(circle at 90% 10%,#4a232c,transparent 35%),radial-gradient(circle at 5% 70%,#3d1d25,transparent 30%),var(--black)}
+header,main,footer{max-width:1000px;margin:auto}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:18px 32px;background:var(--black);border:2px solid var(--pink);border-bottom:0;border-radius:20px 20px 0 0;box-shadow:0 0 30px #fbb4c055}
+header a{color:#fbeaec;text-decoration:none}
+h1,h2,h3,.brand{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+.brand{font-size:1.3rem}
+nav a{margin-left:12px;padding:6px 14px;border-radius:8px;text-transform:uppercase;font-size:.8rem;letter-spacing:.08em}
+nav a:hover,nav a[aria-current]{background:var(--pink);color:var(--black)}
+#menu{display:none}
+main{padding:24px;background:var(--blush);border:2px solid var(--pink);border-top:0;border-radius:0 0 20px 20px;box-shadow:0 0 30px #fbb4c055}
+h1{font-size:3.2rem;line-height:1.1;margin:0 0 20px}
+h2{font-size:1.7rem;line-height:1.25}
+h3{margin:8px 0 0;font-size:1.15rem}
+p{margin:8px 0 16px}
+h1 span,h2 span{color:var(--rose)}
+.hero{display:flex;gap:32px;align-items:center;margin:-24px -24px 24px;padding:48px 40px;background:linear-gradient(160deg,var(--black) 70%,#6d464d);color:#fbeaec;border-radius:0 0 16px 16px}
+.hero>div{flex:1}
+.hero h1 span{display:block;color:var(--pink)}
+.tag{color:var(--rose);text-transform:uppercase;font-size:.8rem;letter-spacing:.12em}
+.hero .tag{color:var(--pink)}
+.art{position:relative;text-align:center}
+.art img{width:270px;max-width:100%;border-radius:140px 140px 14px 14px;border:2px solid var(--pink);box-shadow:0 0 40px #fbb4c088}
+.fly{position:absolute;width:170px;top:-30px;right:-20px;fill:none;filter:drop-shadow(0 0 8px var(--pink));animation:float 5s ease-in-out infinite}
+.w{fill:#fbb4c044;stroke:#ffd9df;stroke-width:2}
+.v{fill:none;stroke:#ffd9df;stroke-width:1.2}
+@keyframes float{50%{transform:translateY(-12px) rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){.fly{animation:none}}
+.btn{display:inline-block;background:var(--pink);color:var(--black);border:0;border-radius:8px;padding:12px 24px;font:inherit;text-decoration:none;text-transform:uppercase;font-size:.85rem;cursor:pointer;margin-top:8px}
+.grid{display:grid;grid-template-columns:3fr 2fr;gap:16px}
+.card,main>section{background:var(--card);border:1px solid #fff;border-radius:14px;padding:16px 24px;margin-bottom:16px}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.work div{padding:60px 16px 0;border-radius:10px;background:linear-gradient(150deg,#fbe4e6,#c99ea3)}
+.cta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;background:#ffcdd5;border-radius:14px;padding:8px 24px 16px}
+.toggle{all:unset;cursor:pointer;display:block;width:100%}
+.toggle::after{content:'−';float:right}
+.toggle[aria-expanded="false"]::after{content:'+'}
+.toggle:focus-visible{outline:2px solid var(--rose)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin-bottom:20px;background:var(--card)}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid #dcc6c4}
+th{background:#f7d5da}
+a{color:var(--rose)}
+label{display:block;margin-top:12px;font-weight:600}
+input,textarea{width:100%;padding:10px;font:inherit;border:1px solid #b9979b;border-radius:8px;background:#fff}
+footer{text-align:center;padding:16px;color:#e9ccd0}
+@media(max-width:700px){
+body{padding:8px}
+.hero{flex-direction:column}
+.grid,.work{grid-template-columns:1fr}
+.fly{width:110px;right:0}
+h1{font-size:2.4rem}
+#menu{display:block;background:none;color:#fbeaec;border:1px solid var(--pink);border-radius:8px;padding:4px 12px}
+nav{display:none;width:100%}
+nav.open{display:block}
+nav a{display:block;margin:6px 0}
+}
